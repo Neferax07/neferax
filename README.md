@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/version-2.0.0-e94560?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/tools-114-58a6ff?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/chains-14-3fb950?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/tools-185-58a6ff?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/chains-22-3fb950?style=for-the-badge&logo=kalilinux&logoColor=white"/>
   <img src="https://img.shields.io/badge/license-MIT-f0883e?style=for-the-badge"/>
 </p>
 
@@ -17,7 +17,7 @@
 ```
 
 <p align="center">
-  <strong>Dark Security Framework — 148 Precision Tools · 19 Attack Chains · HTML Reporting</strong>
+  <strong>Dark Security Framework — 185 Precision Tools · 22 Attack Chains · HTML Reporting</strong>
   <br>
   <sub>Master the dark arts of penetration testing with elegance and precision.</sub>
 </p>
@@ -30,13 +30,13 @@
 
 ```bash
 # Install
-sudo git clone https://github.com/mastergeeky1-cloud/neferax.git /usr/share/neferax
+sudo git clone https://github.com/Neferax07/neferax.git /usr/share/neferax
 cd /usr/share/neferax && sudo python3 install.py
 
 # Or run directly
 sudo neferax scan 10.10.10.1          # Quick vulnerability scan
-sudo neferax full target.com           # Full attack chain (19 suites)
-sudo neferax list                       # Browse all 148 tools
+sudo neferax full target.com           # Full attack chain (22 suites)
+sudo neferax list                       # Browse all 185 tools
 sudo neferax search --method sqli       # Find SQL injection tools
 sudo neferax reports                    # Open HTML report index
 sudo neferax menu                       # Launch TUI
@@ -156,7 +156,7 @@ neferax search --method osint
 
 ---
 
-##   All 148 Tools by Category
+##   All 185 Tools by Category
 
 <details>
 <summary><strong>RECON</strong> (27 tools)</summary>
@@ -296,7 +296,7 @@ Features:
 
 ### From GitHub (recommended)
 ```bash
-git clone https://github.com/mastergeeky1-cloud/neferax.git /usr/share/neferax
+git clone https://github.com/Neferax07/neferax.git /usr/share/neferax
 cd /usr/share/neferax
 sudo python3 install.py
 
@@ -325,7 +325,7 @@ sudo ln -s /usr/share/neferax/neferax_tui.py /usr/bin/neferax-tui
 
 ##   Roadmap
 
-- [x] 148 tools across 14 categories
+- [x] 185 tools across 20 categories
 - [x] 19 attack chains with aggregated HTML reports
 - [x] Permission-aware execution (auto-sudo)
 - [x] Attack method tagging and filtering
@@ -340,5 +340,5 @@ sudo ln -s /usr/share/neferax/neferax_tui.py /usr/bin/neferax-tui
 <p align="center">
   <strong>NEFERAX</strong> — <em>Dark Security Framework</em>
   <br>
-  <sub>mastergeeky1-cloud/neferax</sub>
+  <sub>Neferax07/neferax</sub>
 </p>
